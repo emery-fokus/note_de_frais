@@ -1,0 +1,14 @@
+Analyse cette image de note de frais et retourne un objet JSON avec exactement les champs suivants :
+
+{
+  "type_document": "restaurant | transport | hotel | autre",
+  "fournisseur": "nom du commerce ou de la compagnie, ex: SNCF, Bistrot Paul, Ibis",
+  "date": "date de la dépense au format JJ/MM/AAAA",
+  "montant_ttc": nombre décimal, montant total TTC en euros,
+  "tva": nombre décimal représentant le montant de TVA si lisible, sinon null,
+  "devise": "EUR par défaut, ou autre devise identifiée",
+  "description": "courte description libre du motif de la dépense",
+  "confiance": "haute | moyenne | basse, selon ta certitude sur l'extraction globale"
+}
+
+Retourne uniquement ce JSON, sans aucun texte autour.
